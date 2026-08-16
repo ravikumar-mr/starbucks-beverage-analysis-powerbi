@@ -6,7 +6,6 @@ The dashboard transforms raw Starbucks beverage data into clear and interactive 
 
 ## 📷 Dashboard Preview
 
-Add the dashboard screenshot here:
 <img width="1602" height="982" alt="starbucks dashboard" src="https://github.com/user-attachments/assets/207624ec-f54d-4d88-92e3-f51f632b4f77" />
 
 
