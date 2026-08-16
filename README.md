@@ -7,11 +7,9 @@ The dashboard transforms raw Starbucks beverage data into clear and interactive 
 ## 📷 Dashboard Preview
 
 Add the dashboard screenshot here:
+<img width="1602" height="982" alt="starbucks dashboard" src="https://github.com/user-attachments/assets/207624ec-f54d-4d88-92e3-f51f632b4f77" />
 
-```markdown
-<img width="1591" height="987" alt="Starbucks dashboard 2" src="https://github.com/user-attachments/assets/da8d8b20-92e5-41e6-beff-7206e20ebc00" />
 
-```
 ## 📊 Dashboard Overview
 
 The dashboard provides a complete overview of Starbucks beverages through KPI cards, interactive charts, category analysis, and dynamic filters.
@@ -69,18 +67,6 @@ Users can filter the dashboard according to different beverage preparation metho
 
 All dashboard visuals and KPI cards dynamically update based on the selected filters.
 
-
-## 📁 Project Structure
-
-```text
-starbucks-beverage-analysis-powerbi/
-│
-├── Starbucks-Beverage-Analysis.pbix
-├── dataset/
-│   └── starbucks-data.csv
-├── dashboard.png
-└── README.md
-```
 
 ## 🎯 Project Objective
 
